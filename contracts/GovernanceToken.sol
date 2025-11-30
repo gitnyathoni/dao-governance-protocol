@@ -6,3 +6,4 @@ contract GovernanceToken is ERC20Votes {
         _mint(msg.sender, 1_000_000 * 1e18);
     }
 }
+add delegation voting
